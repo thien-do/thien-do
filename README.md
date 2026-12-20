@@ -1,3 +1,7 @@
+---
+listing: false
+---
+
 # Hi 👋 I'm Thien
 
 On my career as a Software Engineer, see [Work →](./work)

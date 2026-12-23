@@ -80,8 +80,4 @@ Plain text
 | HTML | Center | 128 KB |
 | `style.css` | Right | 4 KB |
 
-## Image
-
-![Thien’s GitHub avatar](https://avatars.githubusercontent.com/u/5953369?v=4)
-
-A final line below the image. [Back to the directory](/foo)
+[Back to the directory](/foo)
